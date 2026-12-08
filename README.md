@@ -26,11 +26,12 @@ src/retarget_nla.py             command-line pipeline: FBX clips -> baked action
 eval/eval_retarget.py           technical evaluation of world-delta transfer, trimming and transitions (Section 5.1)
 eval/eval_sign_preservation.py  pose, contact and surface measures for WD, WD+A, WD+A+C, WD+A+C+N (Section 5.2)
 eval/fbx_dataset_stats.py       statistics of the FBX dataset without Blender (Section 4)
-data/sample/                    10 sample signs (HumanIK FBX, 60 fps), used in the recognisability study;
+data/sample/                    10 sample signs (HumanIK FBX, 60 fps), used in the expert comparison;
                                 glosses.csv maps file names to Kazakh glosses
 data/eval_100_clips_list.txt    the 100 clips of the evaluation sample (random, fixed seed, all 35 sections)
 data/fbx_files.csv              per-file statistics of all 1551 clips
 results/                        per-clip results of eval_sign_preservation.py on the evaluation sample
+study/                          expert comparison (Section 5.3): questionnaire, anonymised responses, summary
 ```
 
 ## Requirements
@@ -112,3 +113,7 @@ on reasonable request. The ten sample clips in `data/sample` are released under 
 ## Licence
 
 Code: MIT. Sample clips: CC BY 4.0.
+
+## Expert comparison
+
+Seven KzSL experts (four interpreters and three native signers who also work as interpreters) compared world-delta transfer with the full method in a blind paired comparison on nine signs (Section 5.3, Table 13). The questionnaire, the anonymised responses and the recomputed summary are in `study/`; see `study/questionnaire.md`.

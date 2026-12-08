@@ -1,0 +1,6 @@
+measure,world_delta_A,full_method_B,equal,p
+"More accurate hand placement, judgements",12,31,20,0.0054
+"Shows the sign more clearly, judgements",12,21,30,0.16
+"Naturalness, mean of judgements (1-5)",3.92,4.16,,0.062
+"Hand pass-through reported, % of judgements",57.1,23.8,,1.9e-05
+"Gloss recognised, % of judgements (both shown together)",98.4,,,
